@@ -982,10 +982,10 @@ function placeOrder(){
   lastOrder = { no: orderNo, grand: t.grand, text: text };
   var btn = $("#placeOrder");
   btn.disabled = true; btn.textContent = "جاري إرسال الطلب...";
-  fetch("https://formsubmit.co/ajax/ahmdssam36@gmail.com", {
+  fetch("https://api.web3forms.com/submit", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
-    body: JSON.stringify({ _subject: "طلب جديد من متجر Stylek — " + orderNo, message: text, name: name, phone: phone })
+    body: JSON.stringify({ access_key: "26f54ad0-65bc-47db-83c5-b4ae6e05401f", subject: "طلب جديد من متجر Stylek — " + orderNo, message: text, name: name, phone: phone })
   }).then(function(r){ if(!r.ok) throw new Error("send failed"); return r.json(); })
   .then(function(){
     drawerStep = "success";
