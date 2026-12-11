@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Stylek — ستايلك | ساعات ومحافظ وكابات وإكسسوارات</title>
+<meta name="description" content="Stylek — متجر إكسسوارات رجالي: ساعات وأطقم ومحافظ وكابات. دفع عند الاستلام وتوصيل لكل المحافظات." />
+<style>html{background:#f6f4f0}@media (prefers-color-scheme:dark){html{background:#141210}}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Archivo:wght@700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Archivo:wght@700;800;900&display=swap" rel="stylesheet" /></noscript>
+<style>
+  :root{
+    --bg:#f6f4f0;
+    --surface:#ffffff;
+    --surface-2:#efece6;
+    --ink:#181410;
+    --muted:#6f675c;
+    --line:#e4ded2;
+    --accent:#9c6b1e;
+    --accent-strong:#7d5514;
+    --accent-soft:#f3e8d2;
+    --dark:#181410;
+    --dark-ink:#f6f1e7;
+    --danger:#b3372a;
+    --ok:#2e7d4f;
+    --shadow:0 10px 30px rgba(24,20,16,.10);
+    --shadow-lg:0 24px 60px rgba(24,20,16,.22);
+    --r-card:14px;
+    --r-btn:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141210;
+      --surface:#1e1a16;
+      --surface-2:#27221c;
+      --ink:#f3eee4;
+      --muted:#aba091;
+      --line:#37312a;
+      --accent:#d9a94f;
+      --accent-strong:#eec26e;
+      --accent-soft:#33291452;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --shadow-lg:0 24px 60px rgba(0,0,0,.55);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Cairo",system-ui,sans-serif;
+    font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  button{font-family:inherit;cursor:pointer}
+  input,select,textarea{font-family:inherit;font-size:1rem;color:var(--ink)}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+  .wrap{max-width:1200px;margin-inline:auto;padding-inline:20px}
+  .latin{font-family:"Archivo","Cairo",sans-serif}
+
+  /* ---------- announcement + header ---------- */
+  .announce{background:var(--dark);color:var(--dark-ink);text-align:center;font-size:.86rem;font-weight:600;padding:8px 16px}
+  .announce b{color:#eec26e}
+  header.site{
+    position:sticky;top:0;z-index:60;background:var(--bg);
+    border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;gap:18px;padding-block:12px}
+  .logo{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.7rem;letter-spacing:.14em;color:var(--ink);text-decoration:none;line-height:1}
+  .logo-wrap{display:flex;align-items:center;gap:11px;text-decoration:none}
+  .logo-img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line);flex:none}
+  .foot-logo-img{width:54px;height:54px;border-radius:50%;object-fit:cover}
+  .cat-card .cat-ph{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--surface-2);color:var(--muted);font-weight:800;font-size:1.05rem}
+  .qv-gallery{display:flex;flex-direction:column;min-width:0}
+  .qv-thumbs{display:flex;gap:8px;padding:10px;background:var(--surface-2)}
+  .qv-thumbs button{width:64px;height:64px;min-height:0;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:none;flex:none}
+  .qv-thumbs button.active{border-color:var(--accent)}
+  .qv-thumbs img{width:100%;height:100%;object-fit:cover}
+  .logo span{color:var(--accent)}
+  nav.main{display:flex;gap:4px;margin-inline-start:8px}
+  nav.main a{
+    color:var(--ink);text-decoration:none;font-weight:700;font-size:.98rem;
+    padding:10px 14px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;
+  }
+  nav.main a:hover{background:var(--surface-2)}
+  .header-actions{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+  .icon-btn{
+    position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    width:46px;height:46px;border-radius:10px;border:1px solid var(--line);
+    background:var(--surface);color:var(--ink);
+  }
+  .icon-btn svg{width:21px;height:21px}
+  .cart-count{
+    position:absolute;top:-7px;inset-inline-start:-7px;min-width:22px;height:22px;padding-inline:5px;
+    border-radius:999px;background:var(--accent);color:#fff;font-size:.78rem;font-weight:800;
+    display:flex;align-items:center;justify-content:center;border:2px solid var(--bg);
+  }
+  .search-row{display:none;padding:0 0 14px}
+  .search-row.open{display:block}
+  .search-row input{
+    width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r-btn);
+    background:var(--surface);
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 30px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(2.1rem,5.2vw,3.4rem);font-weight:900;line-height:1.25;margin:0 0 14px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:1.13rem;color:var(--muted);margin:0 0 26px;max-width:34rem}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    padding:12px 26px;border-radius:var(--r-btn);font-weight:800;font-size:1rem;
+    border:1px solid transparent;text-decoration:none;min-height:50px;
+  }
+  .btn-primary{background:var(--dark);color:var(--dark-ink)}
+  .btn-primary:hover{background:#000}
+  @media (prefers-color-scheme: dark){.btn-primary{background:var(--accent);color:#1c1503}.btn-primary:hover{background:var(--accent-strong)}}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--surface-2)}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:var(--accent-strong)}
+  .hero-stats{display:flex;gap:28px;margin-top:32px;flex-wrap:wrap}
+  .hero-stats .stat b{display:block;font-size:1.25rem;font-weight:900;line-height:1.2}
+  .hero-stats .stat span{color:var(--muted);font-size:.9rem}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:22px;box-shadow:var(--shadow-lg)}
+  .hero-tag{
+    position:absolute;bottom:18px;inset-inline-start:18px;background:var(--surface);
+    border:1px solid var(--line);border-radius:12px;padding:10px 16px;box-shadow:var(--shadow);
+    font-weight:800;font-size:.95rem;display:flex;align-items:center;gap:10px;
+  }
+  .hero-tag .dot{width:9px;height:9px;border-radius:50%;background:var(--ok)}
+
+  /* ---------- trust strip ---------- */
+  .trust{border-block:1px solid var(--line);background:var(--surface);margin-top:14px}
+  .trust-in{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-block:18px}
+  .trust .t{display:flex;align-items:center;gap:12px;padding:6px 4px}
+  .trust .t svg{width:26px;height:26px;flex:none;color:var(--accent)}
+  .trust .t b{display:block;font-size:.98rem;line-height:1.35}
+  .trust .t span{color:var(--muted);font-size:.85rem;line-height:1.4;display:block}
+
+  /* ---------- sections ---------- */
+  section.block{padding:52px 0 8px}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+  .sec-head h2{font-size:1.65rem;font-weight:900;margin:0;line-height:1.3}
+  .sec-head p{color:var(--muted);margin:4px 0 0}
+
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .cat-card{
+    position:relative;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--line);
+    background:var(--surface);text-align:start;padding:0;width:100%;
+  }
+  .cat-card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+  .cat-card:hover img{transform:scale(1.04)}
+  .cat-card .c-body{padding:12px 16px 14px;display:flex;align-items:center;justify-content:space-between}
+  .cat-card .c-body b{font-size:1.05rem}
+  .cat-card .c-body span{color:var(--muted);font-size:.86rem}
+  .cat-card .arrow{color:var(--accent);font-weight:900;font-size:1.2rem}
+
+  /* ---------- shop toolbar ---------- */
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+  .pills{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{
+    padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+    font-weight:700;font-size:.95rem;min-height:44px;
+  }
+  .pill.active{background:var(--dark);color:var(--dark-ink);border-color:var(--dark)}
+  @media (prefers-color-scheme: dark){.pill.active{background:var(--accent);color:#1c1503;border-color:var(--accent)}}
+  .toolbar .spacer{flex:1}
+  .toolbar select{
+    padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-btn);background:var(--surface);font-weight:600;
+  }
+  .toolbar .mini-search{
+    padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-btn);background:var(--surface);min-width:210px;
+  }
+
+  /* ---------- product grid ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media (min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+  @media (min-width:1080px){.grid{grid-template-columns:repeat(4,1fr)}}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);
+    overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .card .imgbox{position:relative;background:var(--surface-2)}
+  .card .imgbox img{width:100%;aspect-ratio:1/1;object-fit:cover;cursor:pointer}
+  .badge{
+    position:absolute;top:10px;inset-inline-start:10px;background:var(--dark);color:var(--dark-ink);
+    font-size:.76rem;font-weight:800;padding:4px 10px;border-radius:999px;
+  }
+  .badge.sale{background:var(--danger);color:#fff}
+  .badge.new{background:var(--accent);color:#fff}
+  .fav{
+    position:absolute;top:8px;inset-inline-end:8px;width:40px;height:40px;border-radius:50%;
+    border:1px solid var(--line);background:var(--surface);display:flex;align-items:center;justify-content:center;color:var(--ink);
+  }
+  .fav svg{width:19px;height:19px}
+  .fav.on{color:var(--danger);border-color:var(--danger)}
+  .fav.on svg path{fill:var(--danger)}
+  .card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:5px;flex:1}
+  .card .cat{color:var(--accent);font-weight:700;font-size:.82rem}
+  .card h3{margin:0;font-size:1.02rem;font-weight:800;line-height:1.45;cursor:pointer}
+  .card h3:hover{color:var(--accent-strong)}
+  .stars{color:#d99a26;font-size:.9rem;letter-spacing:1px;line-height:1}
+  .stars small{color:var(--muted);letter-spacing:0;font-size:.8rem}
+  .price-row{display:flex;align-items:baseline;gap:9px;margin-top:auto;padding-top:6px}
+  .price{font-weight:900;font-size:1.18rem}
+  .price small{font-size:.8rem;font-weight:700;color:var(--muted)}
+  .old{color:var(--muted);text-decoration:line-through;font-size:.92rem}
+  .off{color:var(--danger);font-weight:800;font-size:.82rem}
+  .card .actions{display:flex;gap:8px;margin-top:10px}
+  .add-btn{
+    flex:1;background:var(--dark);color:var(--dark-ink);border:none;border-radius:var(--r-btn);
+    font-weight:800;font-size:.95rem;padding:11px 10px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;
+  }
+  .add-btn:hover{background:#000}
+  @media (prefers-color-scheme: dark){.add-btn{background:var(--accent);color:#1c1503}.add-btn:hover{background:var(--accent-strong)}}
+  .add-btn svg{width:18px;height:18px}
+  .view-btn{
+    width:46px;border-radius:var(--r-btn);border:1px solid var(--line);background:var(--surface);color:var(--ink);
+    display:inline-flex;align-items:center;justify-content:center;
+  }
+  .view-btn svg{width:20px;height:20px}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:56px 20px;border:1px dashed var(--line);
+    border-radius:var(--r-card);color:var(--muted);background:var(--surface);
+  }
+  .empty b{color:var(--ink);display:block;font-size:1.1rem;margin-bottom:6px}
+
+  /* ---------- bundle banner ---------- */
+  .banner{
+    margin-top:56px;background:var(--dark);color:var(--dark-ink);border-radius:20px;
+    padding:38px 34px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;overflow:hidden;
+  }
+  .banner h2{margin:0 0 10px;font-size:1.8rem;font-weight:900;line-height:1.35}
+  .banner p{margin:0 0 20px;color:#cfc6b4;max-width:32rem}
+  .banner .code{
+    display:inline-flex;align-items:center;gap:12px;border:1.5px dashed #eec26e;color:#eec26e;
+    border-radius:10px;padding:10px 18px;font-weight:900;letter-spacing:.12em;font-size:1.1rem;background:transparent;
+  }
+  .banner .code small{letter-spacing:0;color:#cfc6b4;font-weight:600}
+  .banner img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+
+  /* ---------- steps + faq ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:22px}
+  .step .num{
+    width:42px;height:42px;border-radius:50%;background:var(--accent-soft);color:var(--accent-strong);
+    font-weight:900;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:12px;
+  }
+  .step h3{margin:0 0 6px;font-size:1.08rem}
+  .step p{margin:0;color:var(--muted);font-size:.95rem}
+  .faq{max-width:820px}
+  .faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  .faq summary{cursor:pointer;font-weight:800;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.4rem;color:var(--accent);font-weight:900;line-height:1}
+  .faq details[open ] summary::after{content:"−"}
+  .faq details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+
+  /* ---------- footer ---------- */
+  footer.site{margin-top:64px;background:var(--dark);color:var(--dark-ink)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding:44px 0 30px}
+  footer.site h4{margin:0 0 12px;font-size:1.02rem}
+  footer.site p,footer.site a{color:#cfc6b4;font-size:.94rem}
+  footer.site a{text-decoration:none;display:block;padding-block:4px;min-height:32px}
+  footer.site a:hover{color:#eec26e}
+  .foot-logo{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.6rem;letter-spacing:.14em;color:#fff}
+  .foot-logo span{color:#eec26e}
+  .foot-bottom{border-top:1px solid #37312a;padding:16px 0 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#a79c86;font-size:.86rem}
+
+  /* ---------- drawer / cart ---------- */
+  .overlay{
+    position:fixed;inset:0;background:rgba(10,8,5,.55);z-index:80;opacity:0;pointer-events:none;transition:opacity .25s;
+  }
+  .overlay.show{opacity:1;pointer-events:auto}
+  .drawer{
+    position:fixed;top:0;bottom:0;left:0;width:min(430px,94vw);background:var(--bg);z-index:90;
+    transform:translateX(-110%);transition:transform .3s ease;display:flex;flex-direction:column;
+    box-shadow:var(--shadow-lg);
+  }
+  .drawer.open{transform:translateX(0)}
+  .drawer-head{
+    display:flex;align-items:center;justify-content:space-between;padding:18px 20px;
+    border-bottom:1px solid var(--line);background:var(--surface);
+  }
+  .drawer-head h3{margin:0;font-size:1.15rem;font-weight:900}
+  .x-btn{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:1.15rem;color:var(--ink);display:flex;align-items:center;justify-content:center}
+  .drawer-body{flex:1;overflow-y:auto;padding:16px 20px}
+  .cart-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .cart-item img{width:74px;height:74px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+  .cart-item .ci-info{flex:1;min-width:0}
+  .cart-item .ci-name{font-weight:800;font-size:.95rem;line-height:1.4}
+  .cart-item .ci-price{color:var(--muted);font-size:.88rem}
+  .qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:6px;background:var(--surface)}
+  .qty button{width:36px;height:36px;min-height:36px;border:none;background:transparent;font-size:1.05rem;font-weight:800;color:var(--ink)}
+  .qty output{min-width:30px;text-align:center;font-weight:800}
+  .ci-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between}
+  .ci-total{font-weight:900}
+  .rm-btn{border:none;background:transparent;color:var(--danger);font-weight:700;font-size:.85rem;padding:6px;min-height:36px}
+  .cart-empty{text-align:center;color:var(--muted);padding:48px 10px}
+  .cart-empty b{color:var(--ink);display:block;font-size:1.1rem;margin-bottom:6px}
+  .promo{display:flex;gap:8px;margin-top:18px}
+  .promo input{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:var(--r-btn);background:var(--surface);min-width:0}
+  .promo button{padding:11px 18px;border-radius:var(--r-btn);border:1px solid var(--line);background:var(--surface-2);font-weight:800}
+  .promo-msg{font-size:.86rem;margin-top:6px;min-height:1.2em}
+  .promo-msg.ok{color:var(--ok)} .promo-msg.err{color:var(--danger)}
+  .totals{margin-top:16px;border-top:1px solid var(--line);padding-top:14px;display:grid;gap:7px;font-size:.98rem}
+  .totals .row{display:flex;justify-content:space-between}
+  .totals .row.grand{font-weight:900;font-size:1.15rem;border-top:1px dashed var(--line);padding-top:10px;margin-top:4px}
+  .totals .free{color:var(--ok);font-weight:800}
+  .drawer-foot{padding:16px 20px;border-top:1px solid var(--line);background:var(--surface)}
+  .drawer-foot .btn{width:100%}
+  .ship-note{font-size:.84rem;color:var(--muted);text-align:center;margin-top:8px}
+
+  /* checkout form */
+  .field{margin-bottom:13px}
+  .field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:6px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:var(--r-btn);background:var(--surface);
+  }
+  .field textarea{resize:vertical;min-height:74px}
+  .field .err-msg{color:var(--danger);font-size:.83rem;display:none;margin-top:4px}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--danger)}
+  .field.invalid .err-msg{display:block}
+  .pay-opts{display:grid;gap:8px}
+  .pay-opt{
+    display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:var(--r-btn);
+    padding:12px 14px;background:var(--surface);cursor:pointer;font-weight:700;min-height:52px;
+  }
+  .pay-opt input{accent-color:var(--accent);width:19px;height:19px}
+  .pay-opt:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+  .success-box{text-align:center;padding:26px 8px}
+  .success-box .check{
+    width:70px;height:70px;border-radius:50%;background:var(--ok);color:#fff;margin:0 auto 16px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .success-box .check svg{width:34px;height:34px}
+  .success-box h3{margin:0 0 8px;font-size:1.3rem}
+  .success-box p{color:var(--muted);margin:0 0 6px}
+  .success-box .ord{font-weight:900;font-size:1.05rem;color:var(--ink)}
+  .success-box .btn{margin-top:14px;width:100%}
+
+  /* ---------- quick view modal ---------- */
+  .modal{
+    position:fixed;inset:0;z-index:95;display:none;align-items:center;justify-content:center;padding:18px;
+  }
+  .modal.show{display:flex}
+  .modal-box{
+    background:var(--bg);border-radius:18px;max-width:880px;width:100%;max-height:92vh;overflow-y:auto;
+    box-shadow:var(--shadow-lg);position:relative;
+  }
+  .modal-box .x-btn{position:absolute;top:12px;inset-inline-start:12px;z-index:2}
+  .qv-grid{display:grid;grid-template-columns:1fr 1fr}
+  .qv-grid img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+  .qv-info{padding:30px 28px}
+  .qv-info h3{margin:0 0 8px;font-size:1.45rem;font-weight:900;line-height:1.4}
+  .qv-info .desc{color:var(--muted);margin:10px 0 14px}
+  .qv-info ul{margin:0 0 18px;padding-inline-start:20px;color:var(--muted)}
+  .qv-info ul li{margin-bottom:4px}
+  .qv-actions{display:flex;gap:10px;align-items:stretch;margin-top:16px}
+  .qv-actions .qty{margin-top:0}
+  .qv-actions .qty button{width:44px;height:100%}
+  .qv-actions .add-btn{flex:1}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;bottom:22px;inset-inline-start:50%;transform:translate(50%,90px);z-index:120;
+    background:var(--dark);color:var(--dark-ink);padding:13px 22px;border-radius:12px;font-weight:700;
+    box-shadow:var(--shadow-lg);transition:transform .3s ease;display:flex;gap:10px;align-items:center;max-width:92vw;
+  }
+  .toast.show{transform:translate(50%,0)}
+  .toast svg{width:20px;height:20px;color:#7bc47f;flex:none}
+
+  @media (max-width:900px){
+    nav.main{display:none}
+    .hero{padding-top:28px}
+    .hero-grid{grid-template-columns:1fr;gap:26px}
+    .hero-img img{aspect-ratio:4/3.4}
+    .trust-in{grid-template-columns:repeat(2,1fr);gap:14px}
+    .cats{grid-template-columns:repeat(2,1fr)}
+    .banner{grid-template-columns:1fr;padding:28px 22px}
+    .steps{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr;gap:20px}
+    .qv-grid{grid-template-columns:1fr}
+    .qv-grid img{aspect-ratio:4/3}
+    .toolbar .mini-search{flex:1;min-width:150px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="announce">شحن مجاني للطلبات فوق <b>1,000 جنيه</b> · الدفع عند الاستلام · توصيل لكل المحافظات</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="header-in">
+      <a class="logo-wrap" href="#" aria-label="Stylek — ستايلك">
+        <img class="logo-img" src="assets/p1.jpg" alt="لوجو Stylek" />
+        <span class="logo">STYLEK<span>.</span></span>
+      </a>
+      <nav class="main" aria-label="أقسام المتجر">
+        <a href="#shop" data-nav="all">كل المنتجات</a>
+        <a href="#shop" data-nav="watches">ساعات</a>
+        <a href="#shop" data-nav="wallets">محافظ</a>
+        <a href="#shop" data-nav="caps">كابات</a>
+        <a href="#shop" data-nav="accessories">إكسسوارات</a>
+        <a href="#shop" data-nav="headphones">سماعات</a>
+        <a href="#shop" data-nav="combos">كومبو Stylek</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="بحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        </button>
+        <button class="icon-btn" id="cartOpen" aria-label="سلة الشراء">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h15l-1.5 9h-12z"/><path d="M6 7 5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+    <div class="search-row" id="searchRow">
+      <input type="search" id="topSearch" placeholder="دوّر على ساعة، محفظة، كاب…" aria-label="بحث في المنتجات" />
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>تفاصيل صغيرة…<br />بتعمل <em>ستايل كبير</em></h1>
+        <p class="lead">ساعات ومحافظ جلد وكابات وإكسسوارات مختارة قطعة قطعة — خامات محترمة، أسعار واضحة، وتوصيل لحد باب البيت مع الدفع عند الاستلام.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#shop">تسوّق دلوقتي</a>
+          <a class="btn btn-ghost" href="#cats">تصفّح الأقسام</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>+20</b><span>منتج مختار بعناية</span></div>
+          <div class="stat"><b>2–4 أيام</b><span>توصيل لأي محافظة</span></div>
+          <div class="stat"><b>14 يوم</b><span>استرجاع واستبدال</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="assets/p2.jpg" alt="طقم TISSOT: ساعة فضي بمينا بيضاء مع سلسلة وإسورة آية الكرسي" fetchpriority="high" />
+        <div class="hero-tag"><span class="dot"></span> تشكيلة الموسم وصلت</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <div class="wrap trust-in">
+      <div class="t">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg>
+        <div><b>الدفع عند الاستلام</b><span>ادفع كاش لما طلبك يوصلك</span></div>
+      </div>
+      <div class="t">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+        <div><b>شحن سريع</b><span>مجاني للطلبات فوق 1,000 جنيه</span></div>
+      </div>
+      <div class="t">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        <div><b>استرجاع سهل</b><span>استبدال واسترجاع خلال 14 يوم</span></div>
+      </div>
+      <div class="t">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <div><b>جودة مضمونة</b><span>كل قطعة بتتفحص قبل الشحن</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="block wrap" id="cats">
+    <div class="sec-head">
+      <div>
+        <h2>اتسوّق حسب القسم</h2>
+        <p>اختار قسمك وابدأ — كل قطعة بسعرها النهائي، من غير مفاجآت.</p>
+      </div>
+    </div>
+    <div class="cats" id="catCards"></div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="block wrap" id="shop">
+    <div class="sec-head">
+      <div>
+        <h2>المنتجات</h2>
+        <p id="resultCount"></p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <div class="pills" id="pills" role="tablist" aria-label="تصنيفات المنتجات"></div>
+      <div class="spacer"></div>
+      <input class="mini-search" type="search" id="gridSearch" placeholder="ابحث في المنتجات…" aria-label="ابحث في المنتجات" />
+      <select id="sortSel" aria-label="ترتيب المنتجات">
+        <option value="featured">الأبرز</option>
+        <option value="price-asc">السعر: من الأقل للأعلى</option>
+        <option value="price-desc">السعر: من الأعلى للأقل</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+
+    <!-- BUNDLE BANNER -->
+    <div class="banner">
+      <div>
+        <h2>كمّل اللوك ووفّر 10%</h2>
+        <p>استخدم كود الخصم عند إتمام الطلب وهيتخصم 10% من إجمالي مشترياتك — ينفع على أي منتجات، حتى اللي عليها خصم أصلًا.</p>
+        <button class="code" id="copyCode" type="button">STYLEK10 <small>— اضغط للنسخ</small></button>
+      </div>
+      <img src="assets/p3.jpg" alt="طقم ساعة ومحفظة من Stylek" loading="lazy" />
+    </div>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section class="block wrap">
+    <div class="sec-head">
+      <div>
+        <h2>إزاي تطلب؟</h2>
+        <p>٣ خطوات وطلبك يبقى في الطريق.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>اختار منتجاتك</h3><p>ضيف اللي يعجبك لسلّة الشراء من أي قسم: ساعات، محافظ، كابات أو إكسسوارات.</p></div>
+      <div class="step"><div class="num">2</div><h3>املأ بيانات التوصيل</h3><p>اسمك ورقم موبايلك وعنوانك والمحافظة — دقيقة واحدة وتخلص.</p></div>
+      <div class="step"><div class="num">3</div><h3>أكّد على واتساب وادفع عند الاستلام</h3><p>هنبعتلك تفاصيل الطلب جاهزة على واتساب للتأكيد، والدفع كاش أو فودافون كاش عند الاستلام.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block wrap" style="padding-bottom:20px">
+    <div class="sec-head">
+      <div><h2>أسئلة سريعة</h2></div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>الشحن بياخد قد إيه وبيكلّف كام؟</summary>
+        <p>التوصيل من 2 لـ 4 أيام عمل حسب المحافظة. الشحن 60 جنيه، ومجاني تمامًا لأي طلب قيمته 1,000 جنيه أو أكتر.</p>
+      </details>
+      <details>
+        <summary>طرق الدفع المتاحة إيه؟</summary>
+        <p>الدفع عند الاستلام كاش، أو فودافون كاش — اختار اللي يناسبك وانت بتأكّد الطلب.</p>
+      </details>
+      <details>
+        <summary>لو المنتج معجبنيش أو فيه عيب؟</summary>
+        <p>تقدر تسترجع أو تستبدل خلال 14 يوم من الاستلام بشرط إن المنتج يكون بحالته الأصلية. ولو وصل فيه عيب تصنيع، الاستبدال علينا بالكامل.</p>
+      </details>
+      <details>
+        <summary>الساعات عليها ضمان؟</summary>
+        <p>أيوه، كل الساعات عليها ضمان سنة ضد عيوب التصنيع، والمحافظ الجلد الطبيعي مضمونة ضد تقشير الجلد لمدة سنة.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
+          <img class="foot-logo-img" src="assets/p4.jpg" alt="لوجو Stylek" />
+          <div class="foot-logo">STYLEK<span>.</span></div>
+        </div>
+        <p style="max-width:26rem">متجر إكسسوارات مصري — ساعات ومحافظ وكابات وقطع صغيرة بتكمّل أي لوك. جودة تتفحص قطعة قطعة قبل ما توصلك.</p>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="#shop" data-nav="watches">ساعات</a>
+        <a href="#shop" data-nav="wallets">محافظ</a>
+        <a href="#shop" data-nav="caps">كابات</a>
+        <a href="#shop" data-nav="accessories">إكسسوارات</a>
+        <a href="#shop" data-nav="headphones">سماعات</a>
+        <a href="#shop" data-nav="combos">كومبو Stylek</a>
+      </div>
+      <div>
+        <h4>خدمة العملاء</h4>
+        <a href="#shop">كل المنتجات</a>
+        <a href="#" onclick="return false">الشحن والتوصيل: 2–4 أيام</a>
+        <a href="#" onclick="return false">الاسترجاع: خلال 14 يوم</a>
+        <a href="#" onclick="return false">الدفع: عند الاستلام أو فودافون كاش</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Stylek — كل الحقوق محفوظة</span>
+      <span>الأسعار بالجنيه المصري وتشمل ضريبة القيمة المضافة</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="سلة الشراء" aria-hidden="true">
+  <div class="drawer-head">
+    <h3 id="drawerTitle">سلّة الشراء</h3>
+    <button class="x-btn" id="drawerClose" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal" id="qvModal" role="dialog" aria-modal="true" aria-label="عرض سريع للمنتج">
+  <div class="modal-box">
+    <button class="x-btn" id="qvClose" aria-label="إغلاق">✕</button>
+    <div class="qv-grid" id="qvContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ============================================================
+   Stylek — متجر مستقل (من غير Shopify)
+   رقم واتساب استقبال الطلبات: حط رقم المتجر هنا بصيغة دولية
+   من غير + أو مسافات، مثال: "2010xxxxxxxx"
+   لو اتساب فاضي، زر التأكيد هيفتح واتساب باختيار جهة الإرسال.
+============================================================ */
+var STORE_WHATSAPP = "";
+
+var CATEGORIES = {
+  watches: "ساعات",
+  wallets: "محافظ",
+  caps: "كابات",
+  accessories: "إكسسوارات",
+  headphones: "سماعات",
+  combos: "كومبو Stylek"
+};
+
+var PRODUCTS = [
+  { id:1, name:"طقم TISSOT — ساعة فضي + سلسلة وإسورة آية الكرسي", cat:"watches", combo:true, price:400, old:null, badge:"", badgeType:"", img:"assets/p5.jpg", alt:"طقم TISSOT: ساعة فضي بمينا بيضاء وأرقام عربية مع سلسلة بدلاية وإسورة آية الكرسي",
+    desc:"طقم متكامل في علبة واحدة: ساعة TISSOT فضية بمينا بيضاء وأرقام عربية، معاها سلسلة بدلاية وإسورة منقوش عليها آية الكرسي.",
+    feats:["ساعة فضي بمينا أبيض وأرقام عربية","سلسلة بدلاية","إسورة منقوشة بآية الكرسي","اختيار مناسب للإهداء"] },
+  { id:2, name:"طقم CASIO Classic — ساعة + سلسلة وإسورة آية الكرسي", cat:"watches", combo:true, price:300, old:null, badge:"", badgeType:"", img:"assets/p6.jpg", alt:"طقم CASIO Classic: ساعة بمينا أخضر وكحلي مع سلسلة وإسورة آية الكرسي فضي",
+    desc:"طقم CASIO الكلاسيك: ساعة بمينا أخضر وكحلي، مع سلسلة آية الكرسي باللون الفضي وإسورة آية الكرسي فضي.",
+    feats:["ساعة بمينا أخضر وكحلي","سلسلة آية الكرسي — فضي","إسورة آية الكرسي — فضي"] },
+  { id:3, name:"ساعة TISSOT استانلس — فضي", cat:"watches", price:245, old:null, badge:"", badgeType:"", img:"assets/p7.jpg", alt:"ساعة TISSOT استانلس باللون الفضي",
+    desc:"ساعة TISSOT استانلس باللون الفضي بتصميم كلاسيكي نظيف — بتليق على الشغل والمناسبات بنفس السهولة.",
+    feats:["هيكل وسوار استانلس فضي","تصميم كلاسيكي","مناسبة للبس اليومي والمناسبات"] },
+  { id:4, name:"ساعة Rolex جلد — 2 عداد نتيجة", cat:"watches", price:200, old:null, badge:"", badgeType:"", img:"assets/p8.jpg", alt:"ساعة Rolex بحزام جلد مختوم باسم البراند",
+    desc:"ساعة Rolex بحزام جلد مختوم باسم البراند، وفيها 2 عداد نتيجة بيبينوا اليوم والتاريخ.",
+    feats:["2 عداد نتيجة: اليوم والتاريخ","حزام جلد مختوم باسم البراند"] },
+  { id:5, name:"طقم ساعة أسود + حظاظة خرز بفواصل دهبي", cat:"watches", price:240, old:null, badge:"", badgeType:"", img:"assets/p9.jpg", alt:"ساعة سوداء بأرقام عربية دهبي مع حظاظة خرز أسود بفواصل دهبي",
+    desc:"طقم لعشاق الأسود: ساعة سوداء بأرقام عربية باللون الدهبي، معاها حظاظة خرز أسود بفواصل دهبي.",
+    feats:["ساعة سوداء بأرقام عربية دهبي","حظاظة خرز أسود","فواصل باللون الدهبي"] },
+  { id:6, name:"طقم AP — ساعة + سلسلة وإسورة آية الكرسي", cat:"watches", combo:true, price:360, old:null, badge:"", badgeType:"", img:"assets/p10.jpg", imgs:["assets/p11.jpg","assets/p12.jpg"], alt:"طقم AP: ساعة فضي مع سلسلة وإسورة آية الكرسي",
+    desc:"طقم AP: ساعة مع سلسلة آية الكرسي فضي وإسورة آية الكرسي. المينا متاحة بالأبيض أو الأسود، الاتنين بأرقام عربية — اختار لونك واكتبه في ملاحظات الطلب.",
+    feats:["ساعة AP بأرقام عربية","سلسلة آية الكرسي — فضي","إسورة آية الكرسي","المينا: أبيض أو أسود"] },
+  { id:7, name:"طقم NIKE أسود — ساعة + سلسلة وحظاظة جلد", cat:"watches", combo:true, price:320, old:null, badge:"", badgeType:"", img:"assets/p13.jpg", alt:"طقم NIKE أسود: ساعة وسلسلة بدلاية خريطة أفريقيا وحظاظة جلد مجدول",
+    desc:"طقم NIKE الأسود: ساعة، سلسلة بدلاية خريطة أفريقيا، وحظاظة جلد مجدول.",
+    feats:["ساعة NIKE سوداء","سلسلة بدلاية خريطة أفريقيا","حظاظة جلد مجدول"] },
+  { id:8, name:"طقم Rolex — ساعة + سلسلة وخاتم وإسورة", cat:"watches", combo:true, price:330, old:null, badge:"", badgeType:"", img:"assets/p14.jpg", alt:"طقم Rolex: ساعة وسلسلة فضي بدلاية سوداء وخاتم أسود وإسورة بنقوش آية الكرسي",
+    desc:"طقم Rolex من أربع قطع: ساعة، سلسلة فضي بدلاية سوداء، خاتم أسود، وإسورة سوداء بنقوش آية الكرسي. المينا متاحة بالأبيض أو الأسود.",
+    feats:["ساعة Rolex — مينا أبيض أو أسود","سلسلة فضي بدلاية سوداء","خاتم أسود","إسورة سوداء بنقوش آية الكرسي"] },
+  { id:9, name:"ساعة TISSOT جلد — 2 عداد نتيجة", cat:"watches", price:200, old:null, badge:"", badgeType:"", img:"assets/p15.jpg", alt:"ساعة TISSOT بحزام جلد مختوم",
+    desc:"ساعة TISSOT بحزام جلد مختوم و2 عداد نتيجة — ستايل كلاسيكي بسعر ممتاز.",
+    feats:["2 عداد نتيجة","حزام جلد مختوم"] },
+  { id:10, name:"طقم ساعة + محفظة — Rolex أو Armani", cat:"watches", combo:true, price:450, old:null, badge:"", badgeType:"", img:"assets/p16.jpg", alt:"طقم ساعة Rolex سوداء مع محفظة، أو ساعة Armani فضية مع محفظتها",
+    desc:"اختار طقمك: ساعة Rolex سوداء مع محفظة BOSS سوداء، أو ساعة Armani فضية مع محفظة Armani. ومتاح التبديل بين الأطقم — اكتب اختيارك في ملاحظات الطلب.",
+    feats:["Rolex أسود + محفظة BOSS سوداء","أو Armani فضي + محفظة Armani","متاح التبديل بين الأطقم"] },
+  { id:11, name:"ساعة CARRERA جلد — 2 عداد نتيجة", cat:"watches", price:200, old:null, badge:"", badgeType:"", img:"assets/p17.jpg", alt:"ساعة CARRERA بحزام جلد مختوم",
+    desc:"ساعة CARRERA بحزام جلد مختوم و2 عداد نتيجة. الحزام متاح بألوان: بيج وأخضر زيتوني وكحلي — اكتب لونك في ملاحظات الطلب.",
+    feats:["2 عداد نتيجة","حزام جلد مختوم","ألوان الحزام: بيج، أخضر زيتوني، كحلي"] },
+  { id:12, name:"طقم AP الأسود كاربون — ساعة + سلسلة وإسورة", cat:"watches", combo:true, price:300, old:null, badge:"", badgeType:"", img:"assets/p18.jpg", alt:"طقم AP الأسود كاربون: ساعة سوداء وسلسلة وإسورة آية الكرسي بالأسود",
+    desc:"طقم AP الأسود بالكامل بلمسة كاربون: ساعة AP سوداء، سلسلة آية الكرسي سوداء، وإسورة آية الكرسي سوداء.",
+    feats:["ساعة AP سوداء","سلسلة آية الكرسي — أسود","إسورة آية الكرسي — أسود"] },
+  { id:13, name:"ساعات جلد رجالي — أجدد الأشكال", cat:"watches", price:200, old:null, badge:"", badgeType:"", img:"assets/p19.jpg", alt:"تشكيلة ساعات جلد رجالي من ماركات عالمية",
+    desc:"أجدد أشكال الساعات الجلد الرجالي من ماركات عالمية: Emporio Armani وCK وRALAX وOMEGA وCASIO — اختار الموديل اللي يعجبك واكتبه في ملاحظات الطلب.",
+    feats:["Emporio Armani وCK","RALAX وOMEGA وCASIO","أحزمة جلد"] },
+  { id:14, name:"تجميعة ساعات جلد — أوستيك إسباني مختوم", cat:"watches", price:275, old:null, badge:"", badgeType:"", img:"assets/p20.jpg", alt:"تجميعة ساعات جلد من ماركات عالمية بأوستيك إسباني مختوم",
+    desc:"تجميعة ساعات بأوستيك جلد إسباني مختوم و2 عداد نتيجة، من ماركات: CITIZEN وFOSSIL وCasio Edifice وArmani Exchange وRolex وTommy Hilfiger وCK وTissot — اختار موديلك واكتبه في ملاحظات الطلب.",
+    feats:["أوستيك جلد إسباني مختوم","2 عداد نتيجة","ماركات عالمية متعددة"] },
+  { id:15, name:"محفظة Calvin Klein رجالي — أسود", cat:"wallets", price:330, old:null, badge:"", badgeType:"", img:"assets/p21.jpg", alt:"محفظة Calvin Klein رجالي سوداء",
+    desc:"محفظة Calvin Klein رجالي باللون الأسود — تصميم عملي وأنيق للاستخدام اليومي.",
+    feats:["لون أسود","تصميم رجالي عملي"] },
+  { id:16, name:"محفظة COACH رجالي — أسود مع بوكس", cat:"wallets", price:330, old:null, badge:"", badgeType:"", img:"assets/p22.jpg", alt:"محفظة COACH رجالي سوداء بنقشة C بارزة مع بوكس Coach",
+    desc:"محفظة COACH رجالي سوداء بنقشة C البارزة، وبتوصلك مع بوكس Coach — جاهزة للإهداء.",
+    feats:["نقشة C بارزة","مع بوكس Coach","لون أسود"] },
+  { id:17, name:"كارد هولدر GIORGIO ARMANI", cat:"wallets", price:220, old:null, badge:"", badgeType:"", img:"assets/p23.jpg", alt:"كارد هولدر GIORGIO ARMANI",
+    desc:"كارد هولدر GIORGIO ARMANI بحجم عملي للكروت، متاح بألوان: أسود وبني غامق وهافان — اكتب لونك في ملاحظات الطلب.",
+    feats:["ألوان: أسود، بني غامق، هافان","حجم عملي للكروت"] },
+  { id:18, name:"محافظ لوكس — ماركات عالمية", cat:"wallets", price:330, old:null, badge:"", badgeType:"", img:"assets/p24.jpg", alt:"محافظ لوكس من ماركات عالمية",
+    desc:"محافظ لوكس بماتيريال عالية من ماركات عالمية: Giorgio Armani وTommy Hilfiger وCK وLacoste وLouis Vuitton وDior وGucci وMontblanc — اختار الماركة واكتبها في ملاحظات الطلب.",
+    feats:["ماتيريال عالية الجودة","Giorgio Armani وTommy Hilfiger وCK","Lacoste وLouis Vuitton وDior","Gucci وMontblanc"] },
+  { id:19, name:"بريسلت Lacoste رجالي", cat:"accessories", price:250, old:null, badge:"", badgeType:"", img:"assets/p25.jpg", alt:"بريسلت Lacoste رجالي بألوان متعددة",
+    desc:"بريسلت Lacoste رجالي بألوان متعددة. تقدر تضيف البوكس والشنطة الأصلية بـ 50 جنيه زيادة — اكتبها في ملاحظات الطلب لو عايزها.",
+    feats:["ألوان متعددة","إضافة البوكس والشنطة الأصلية: +50 جنيه"] },
+  { id:20, name:"طقم LACOSTE Classic Set — بريسلت وبانجل وخاتم", cat:"accessories", combo:true, price:440, old:null, badge:"", badgeType:"", img:"assets/p26.jpg", alt:"طقم LACOSTE Classic: بريسلت وبانجل وخاتم",
+    desc:"طقم LACOSTE الكلاسيك من ثلاث قطع: Bracelet + Bangle + Ring، متاح بتشكيلتين: فضي×أخضر وأسود×أخضر.",
+    feats:["Bracelet + Bangle + Ring","فضي×أخضر أو أسود×أخضر"] }
+];
+
+var FREE_SHIPPING = 1000;
+var SHIPPING_FEE = 60;
+var PROMOS = { "STYLEK10": 0.10 };
+
+var state = { cat:"all", query:"", sort:"featured" };
+var cart = new Map();      /* id -> qty (ذاكرة الجلسة فقط) */
+var favs = new Set();
+var promoApplied = null;
+var drawerStep = "cart";   /* cart | checkout | success */
+var lastOrder = null;
+
+function fmt(n){ return n.toLocaleString("en-EG"); }
+function $(s){ return document.querySelector(s); }
+function stars(r){
+  var full = Math.round(r);
+  var s = "";
+  for (var i=0;i<5;i++) s += i < full ? "★" : "☆";
+  return s;
+}
+function productById(id){ for (var i=0;i<PRODUCTS.length;i++) if (PRODUCTS[i].id===id) return PRODUCTS[i]; return null; }
+function cartCountTotal(){ var t=0; cart.forEach(function(q){ t+=q; }); return t; }
+function cartSubtotal(){ var t=0; cart.forEach(function(q,id){ t += productById(id).price * q; }); return t; }
+
+/* ---------- render: categories ---------- */
+function renderCats(){
+  var counts = {};
+  PRODUCTS.forEach(function(p){ if (!(p.cat==="watches" && p.combo)) counts[p.cat] = (counts[p.cat]||0)+1; if (p.combo) counts.combos = (counts.combos||0)+1; });
+  var imgs = { watches:"assets/p27.jpg", wallets:"assets/p28.jpg", caps:null, accessories:"assets/p29.jpg", headphones:null, combos:"assets/p30.jpg" };
+  var alts = { watches:"ساعات وأطقم Stylek", wallets:"محافظ Stylek", caps:"كابات Stylek", accessories:"إكسسوارات Stylek", headphones:"سماعات Stylek", combos:"أطقم وعروض كومبو Stylek" };
+  var html = "";
+  Object.keys(CATEGORIES).forEach(function(key){
+    var media = imgs[key] ? '<img src="'+imgs[key]+'" alt="'+alts[key]+'" loading="lazy" />' : '<span class="cat-ph">قريبًا</span>';
+    var countTxt = counts[key] ? counts[key] + ' منتج' : 'منتجات قادمة قريبًا';
+    html += '<button class="cat-card" data-cat="'+key+'" aria-label="تصفح قسم '+CATEGORIES[key]+'">'
+      + media
+      + '<span class="c-body"><span><b>'+CATEGORIES[key]+'</b><br /><span>'+countTxt+'</span></span><span class="arrow">←</span></span>'
+      + '</button>';
+  });
+  $("#catCards").innerHTML = html;
+  document.querySelectorAll(".cat-card").forEach(function(el){
+    el.addEventListener("click", function(){ setCategory(el.getAttribute("data-cat")); document.getElementById("shop").scrollIntoView({behavior:"smooth"}); });
+  });
+}
+
+/* ---------- render: pills ---------- */
+function renderPills(){
+  var keys = ["all"].concat(Object.keys(CATEGORIES));
+  var html = "";
+  keys.forEach(function(k){
+    var label = k==="all" ? "الكل" : CATEGORIES[k];
+    html += '<button class="pill'+(state.cat===k?" active":"")+'" data-pill="'+k+'" role="tab" aria-selected="'+(state.cat===k)+'">'+label+'</button>';
+  });
+  $("#pills").innerHTML = html;
+  document.querySelectorAll("[data-pill]").forEach(function(el){
+    el.addEventListener("click", function(){ setCategory(el.getAttribute("data-pill")); });
+  });
+}
+function setCategory(k){ state.cat = k; renderPills(); renderGrid(); }
+
+/* ---------- render: grid ---------- */
+function visibleProducts(){
+  var list = PRODUCTS.filter(function(p){
+    var okCat = state.cat==="all" || (state.cat==="combos" ? !!p.combo : (state.cat==="watches" ? (p.cat==="watches" && !p.combo) : p.cat===state.cat));
+    var q = state.query.trim();
+    var okQ = !q || p.name.indexOf(q) > -1 || p.desc.indexOf(q) > -1 || CATEGORIES[p.cat].indexOf(q) > -1;
+    return okCat && okQ;
+  });
+  if (state.sort==="price-asc") list = list.slice().sort(function(a,b){ return a.price-b.price; });
+  if (state.sort==="price-desc") list = list.slice().sort(function(a,b){ return b.price-a.price; });
+  if (state.sort==="rating") list = list.slice().sort(function(a,b){ return b.rating-a.rating; });
+  return list;
+}
+function renderGrid(){
+  var list = visibleProducts();
+  $("#resultCount").textContent = list.length ? ("بيعرض " + list.length + " منتج") : "";
+  if (!list.length){
+    if (state.cat === "caps" && !state.query.trim()){
+      $("#grid").innerHTML = '<div class="empty"><b>قسم الكابات بيجهّز</b>منتجات الكابات هتوصل قريبًا — اتصفّح باقي الأقسام دلوقتي.</div>';
+    } else if (state.cat === "headphones" && !state.query.trim()){
+      $("#grid").innerHTML = '<div class="empty"><b>قسم السماعات بيجهّز</b>منتجات السماعات هتوصل قريبًا — اتصفّح باقي الأقسام دلوقتي.</div>';
+    } else {
+      $("#grid").innerHTML = '<div class="empty"><b>مفيش منتجات مطابقة</b>جرّب كلمة بحث تانية أو اختار قسم مختلف.</div>';
+    }
+    return;
+  }
+  var html = "";
+  list.forEach(function(p){
+    var off = p.old ? Math.round((1 - p.price/p.old) * 100) : 0;
+    html += '<article class="card">'
+      + '<div class="imgbox">'
+      +   '<img src="'+p.img+'" alt="'+p.alt+'" loading="lazy" data-view="'+p.id+'" />'
+      +   (p.badge ? '<span class="badge '+p.badgeType+'">'+p.badge+'</span>' : '')
+      +   '<button class="fav'+(favs.has(p.id)?" on":"")+'" data-fav="'+p.id+'" aria-label="إضافة للمفضلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.7C6 16.6 3 13.2 3 9.6 3 7 5 5 7.5 5c1.7 0 3.4 1 4.5 2.6C13.1 6 14.8 5 16.5 5 19 5 21 7 21 9.6c0 3.6-3 7-9 11.1z"/></svg></button>'
+      + '</div>'
+      + '<div class="body">'
+      +   '<span class="cat">'+CATEGORIES[p.cat]+'</span>'
+      +   '<h3 data-view="'+p.id+'">'+p.name+'</h3>'
+      +   '<div class="price-row"><span class="price">'+fmt(p.price)+' <small>جنيه</small></span>'
+      +   (p.old ? '<span class="old">'+fmt(p.old)+'</span><span class="off">وفّر '+off+'%</span>' : '')
+      +   '</div>'
+      +   '<div class="actions">'
+      +     '<button class="add-btn" data-add="'+p.id+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h15l-1.5 9h-12z"/><path d="M6 7 5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>ضيف للسلة</button>'
+      +     '<button class="view-btn" data-view="'+p.id+'" aria-label="عرض سريع لـ '+p.name+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>'
+      +   '</div>'
+      + '</div></article>';
+  });
+  $("#grid").innerHTML = html;
+  bindGrid();
+}
+function bindGrid(){
+  document.querySelectorAll("[data-add]").forEach(function(el){
+    el.addEventListener("click", function(){ addToCart(parseInt(el.getAttribute("data-add"),10), 1); });
+  });
+  document.querySelectorAll("[data-view]").forEach(function(el){
+    el.addEventListener("click", function(){ openQuickView(parseInt(el.getAttribute("data-view"),10)); });
+  });
+  document.querySelectorAll("[data-fav]").forEach(function(el){
+    el.addEventListener("click", function(){
+      var id = parseInt(el.getAttribute("data-fav"),10);
+      if (favs.has(id)) { favs.delete(id); showToast("اتشال من المفضلة"); }
+      else { favs.add(id); showToast("اتضاف للمفضلة"); }
+      renderGrid();
+    });
+  });
+}
+
+/* ---------- cart ---------- */
+function addToCart(id, qty){
+  cart.set(id, (cart.get(id)||0) + qty);
+  updateCartBadge();
+  var p = productById(id);
+  showToast("اتضاف للسلة: " + p.name);
+  if (drawerStep !== "cart") drawerStep = "cart";
+  renderDrawer();
+}
+function setQty(id, qty){
+  if (qty <= 0) cart.delete(id); else cart.set(id, qty);
+  updateCartBadge(); renderDrawer();
+}
+function updateCartBadge(){
+  var n = cartCountTotal();
+  var badge = $("#cartCount");
+  badge.hidden = n === 0;
+  badge.textContent = n;
+}
+function totals(){
+  var sub = cartSubtotal();
+  var discount = promoApplied ? Math.round(sub * PROMOS[promoApplied]) : 0;
+  var ship = sub === 0 ? 0 : ((sub - discount) >= FREE_SHIPPING ? 0 : SHIPPING_FEE);
+  return { sub:sub, discount:discount, ship:ship, grand: sub - discount + ship };
+}
+function renderDrawer(){
+  var body = $("#drawerBody"), foot = $("#drawerFoot");
+  var title = $("#drawerTitle");
+  if (drawerStep === "checkout"){ renderCheckout(body, foot, title); return; }
+  if (drawerStep === "success"){ renderSuccess(body, foot, title); return; }
+  title.textContent = "سلّة الشراء" + (cartCountTotal() ? " (" + cartCountTotal() + ")" : "");
+  if (cart.size === 0){
+    body.innerHTML = '<div class="cart-empty"><b>سلّتك فاضية</b>لسه مضفتش حاجة — ارجع للمنتجات واختار اللي يعجبك.</div>';
+    foot.innerHTML = '<button class="btn btn-primary" id="continueBtn">كمّل تسوّق</button>';
+    $("#continueBtn").addEventListener("click", closeDrawer);
+    return;
+  }
+  var html = "";
+  cart.forEach(function(qty, id){
+    var p = productById(id);
+    html += '<div class="cart-item">'
+      + '<img src="'+p.img+'" alt="'+p.alt+'" />'
+      + '<div class="ci-info"><div class="ci-name">'+p.name+'</div>'
+      + '<div class="ci-price">'+fmt(p.price)+' جنيه للقطعة</div>'
+      + '<span class="qty"><button data-dec="'+id+'" aria-label="إنقاص الكمية">−</button><output>'+qty+'</output><button data-inc="'+id+'" aria-label="زيادة الكمية">+</button></span>'
+      + '</div>'
+      + '<div class="ci-side"><span class="ci-total">'+fmt(p.price*qty)+' جنيه</span>'
+      + '<button class="rm-btn" data-rm="'+id+'">إزالة</button></div>'
+      + '</div>';
+  });
+  html += '<div class="promo"><input type="text" id="promoInput" placeholder="عندك كود خصم؟ جرّب STYLEK10" value="'+(promoApplied||"")+'" aria-label="كود الخصم" />'
+    + '<button id="promoBtn" type="button">تطبيق</button></div>'
+    + '<div class="promo-msg" id="promoMsg"></div>';
+  var t = totals();
+  html += '<div class="totals">'
+    + '<div class="row"><span>المجموع الفرعي</span><span>'+fmt(t.sub)+' جنيه</span></div>'
+    + (t.discount ? '<div class="row"><span>خصم الكود ('+promoApplied+')</span><span>− '+fmt(t.discount)+' جنيه</span></div>' : '')
+    + '<div class="row"><span>الشحن</span><span>'+(t.ship===0 ? '<span class="free">مجاني</span>' : fmt(t.ship)+' جنيه')+'</span></div>'
+    + '<div class="row grand"><span>الإجمالي</span><span>'+fmt(t.grand)+' جنيه</span></div>'
+    + '</div>';
+  if (t.ship > 0) html += '<p class="ship-note">ضيف منتجات بـ '+fmt(FREE_SHIPPING - (t.sub - t.discount))+' جنيه كمان والشحن يبقى مجاني.</p>';
+  body.innerHTML = html;
+  foot.innerHTML = '<button class="btn btn-primary" id="toCheckout">إتمام الطلب</button>'
+    + '<div class="ship-note">الدفع عند الاستلام — كاش أو فودافون كاش</div>';
+  document.querySelectorAll("[data-inc]").forEach(function(el){ el.addEventListener("click", function(){ var id=+el.getAttribute("data-inc"); setQty(id, cart.get(id)+1); }); });
+  document.querySelectorAll("[data-dec]").forEach(function(el){ el.addEventListener("click", function(){ var id=+el.getAttribute("data-dec"); setQty(id, cart.get(id)-1); }); });
+  document.querySelectorAll("[data-rm]").forEach(function(el){ el.addEventListener("click", function(){ setQty(+el.getAttribute("data-rm"), 0); }); });
+  $("#promoBtn").addEventListener("click", applyPromo);
+  $("#promoInput").addEventListener("keydown", function(e){ if (e.key === "Enter") applyPromo(); });
+  $("#toCheckout").addEventListener("click", function(){ drawerStep = "checkout"; renderDrawer(); $("#drawerBody").scrollTop = 0; });
+}
+function applyPromo(){
+  var code = $("#promoInput").value.trim().toUpperCase();
+  var msg = $("#promoMsg");
+  if (PROMOS[code]){
+    promoApplied = code;
+    renderDrawer();
+    var m2 = $("#promoMsg");
+    m2.textContent = "تمام! اتطبق خصم 10% على طلبك.";
+    m2.className = "promo-msg ok";
+  } else {
+    promoApplied = null;
+    msg.textContent = "الكود ده مش صالح — تأكد منه وجرّب تاني.";
+    msg.className = "promo-msg err";
+  }
+}
+
+/* ---------- checkout ---------- */
+function renderCheckout(body, foot, title){
+  title.textContent = "بيانات التوصيل";
+  var t = totals();
+  var itemsHtml = "";
+  cart.forEach(function(qty, id){
+    var p = productById(id);
+    itemsHtml += '<div class="row"><span>'+p.name+' × '+qty+'</span><span>'+fmt(p.price*qty)+' جنيه</span></div>';
+  });
+  body.innerHTML =
+    '<div class="totals" style="margin-top:0;border-top:none;padding-top:0">' + itemsHtml
+    + (t.discount ? '<div class="row"><span>خصم ('+promoApplied+')</span><span>− '+fmt(t.discount)+' جنيه</span></div>' : '')
+    + '<div class="row"><span>الشحن</span><span>'+(t.ship===0 ? "مجاني" : fmt(t.ship)+" جنيه")+'</span></div>'
+    + '<div class="row grand"><span>الإجمالي عند الاستلام</span><span>'+fmt(t.grand)+' جنيه</span></div></div>'
+    + '<form id="coForm" novalidate style="margin-top:20px">'
+    + '<div class="field" id="f-name"><label for="co-name">الاسم بالكامل</label><input id="co-name" type="text" autocomplete="name" placeholder="مثال: أحمد محمد" /><span class="err-msg">من فضلك اكتب الاسم</span></div>'
+    + '<div class="field" id="f-phone"><label for="co-phone">رقم الموبايل (واتساب)</label><input id="co-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" /><span class="err-msg">اكتب رقم موبايل مصري صحيح: 11 رقم بيبدأ بـ 01</span></div>'
+    + '<div class="field" id="f-city"><label for="co-city">المحافظة</label><select id="co-city"><option value="">اختر المحافظة…</option><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>الدقهلية</option><option>الشرقية</option><option>الغربية</option><option>المنوفية</option><option>القليوبية</option><option>البحيرة</option><option>كفر الشيخ</option><option>دمياط</option><option>بورسعيد</option><option>الإسماعيلية</option><option>السويس</option><option>الفيوم</option><option>بني سويف</option><option>المنيا</option><option>أسيوط</option><option>سوهاج</option><option>قنا</option><option>الأقصر</option><option>أسوان</option><option>البحر الأحمر</option><option>مطروح</option><option>شمال سيناء</option><option>جنوب سيناء</option><option>الوادي الجديد</option></select><span class="err-msg">اختر المحافظة</span></div>'
+    + '<div class="field" id="f-addr"><label for="co-addr">العنوان بالتفصيل</label><textarea id="co-addr" placeholder="الشارع، رقم العمارة، علامة مميزة…"></textarea><span class="err-msg">اكتب العنوان عشان نعرف نوصّل</span></div>'
+    + '<div class="field"><label>طريقة الدفع</label><div class="pay-opts">'
+    + '<label class="pay-opt"><input type="radio" name="pay" value="الدفع عند الاستلام (كاش)" checked /> الدفع عند الاستلام — كاش</label>'
+    + '<label class="pay-opt"><input type="radio" name="pay" value="فودافون كاش" /> فودافون كاش</label>'
+    + '</div></div>'
+    + '<div class="field"><label for="co-notes">ملاحظات (اختياري)</label><input id="co-notes" type="text" placeholder="أي حاجة عايز تقولها عن الطلب" /></div>'
+    + '</form>';
+  foot.innerHTML = '<button class="btn btn-accent" id="placeOrder">تأكيد الطلب عبر واتساب</button>'
+    + '<button class="btn btn-ghost" id="backToCart" style="width:100%;margin-top:8px">← رجوع للسلة</button>';
+  $("#backToCart").addEventListener("click", function(){ drawerStep = "cart"; renderDrawer(); });
+  $("#placeOrder").addEventListener("click", placeOrder);
+}
+function fieldInvalid(id, bad){ document.getElementById(id).classList.toggle("invalid", bad); return !bad; }
+function placeOrder(){
+  var name = $("#co-name").value.trim();
+  var phone = $("#co-phone").value.trim().replace(/[\s-]/g,"");
+  var city = $("#co-city").value;
+  var addr = $("#co-addr").value.trim();
+  var notes = $("#co-notes").value.trim();
+  var pay = document.querySelector('input[name="pay"]:checked').value;
+  var ok = true;
+  ok = fieldInvalid("f-name", name.length < 3) && ok;
+  ok = fieldInvalid("f-phone", !/^01[0-9]{9}$/.test(phone)) && ok;
+  ok = fieldInvalid("f-city", !city) && ok;
+  ok = fieldInvalid("f-addr", addr.length < 8) && ok;
+  if (!ok){ showToast("كمّل البيانات المطلوبة الأول"); return; }
+  var t = totals();
+  var orderNo = "STK-" + Math.floor(100000 + Math.random()*900000);
+  var lines = [];
+  lines.push("طلب جديد من متجر Stylek");
+  lines.push("رقم الطلب: " + orderNo);
+  lines.push("———————");
+  cart.forEach(function(qty, id){
+    var p = productById(id);
+    lines.push("• " + p.name + " × " + qty + " = " + fmt(p.price*qty) + " جنيه");
+  });
+  lines.push("———————");
+  lines.push("المجموع الفرعي: " + fmt(t.sub) + " جنيه");
+  if (t.discount) lines.push("خصم (" + promoApplied + "): − " + fmt(t.discount) + " جنيه");
+  lines.push("الشحن: " + (t.ship===0 ? "مجاني" : fmt(t.ship) + " جنيه"));
+  lines.push("الإجمالي: " + fmt(t.grand) + " جنيه");
+  lines.push("———————");
+  lines.push("الاسم: " + name);
+  lines.push("الموبايل: " + phone);
+  lines.push("المحافظة: " + city);
+  lines.push("العنوان: " + addr);
+  lines.push("الدفع: " + pay);
+  if (notes) lines.push("ملاحظات: " + notes);
+  var text = lines.join("\n");
+  lastOrder = { no: orderNo, grand: t.grand, text: text };
+  var url = "https://wa.me/" + (STORE_WHATSAPP ? STORE_WHATSAPP : "") + "?text=" + encodeURIComponent(text);
+  window.open(url, "_blank");
+  drawerStep = "success";
+  cart.clear(); promoApplied = null; updateCartBadge();
+  renderDrawer();
+}
+function renderSuccess(body, foot, title){
+  title.textContent = "تم إرسال الطلب";
+  body.innerHTML = '<div class="success-box">'
+    + '<div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></div>'
+    + '<h3>شكرًا! طلبك اتبعت على واتساب</h3>'
+    + '<p>رقم الطلب</p><p class="ord">'+lastOrder.no+'</p>'
+    + '<p>الإجمالي عند الاستلام: <b>'+fmt(lastOrder.grand)+' جنيه</b></p>'
+    + '<p>لو رسالة الواتساب مفتحتش، انسخ تفاصيل الطلب من الزرار اللي تحت وابعتها لنا يدويًا.</p>'
+    + '<button class="btn btn-ghost" id="copyOrder">نسخ تفاصيل الطلب</button>'
+    + '</div>';
+  foot.innerHTML = '<button class="btn btn-primary" id="successClose">كمّل تسوّق</button>';
+  $("#copyOrder").addEventListener("click", function(){
+    copyText(lastOrder.text);
+    showToast("اتنسخت تفاصيل الطلب");
+  });
+  $("#successClose").addEventListener("click", function(){ drawerStep = "cart"; closeDrawer(); renderDrawer(); });
+}
+
+/* ---------- drawer open/close ---------- */
+function openDrawer(){
+  drawerStep = cart.size && drawerStep==="success" ? "success" : "cart";
+  if (drawerStep !== "success") drawerStep = "cart";
+  renderDrawer();
+  $("#drawer").classList.add("open");
+  $("#drawer").setAttribute("aria-hidden","false");
+  $("#overlay").classList.add("show");
+  document.body.style.overflow = "hidden";
+}
+function closeDrawer(){
+  $("#drawer").classList.remove("open");
+  $("#drawer").setAttribute("aria-hidden","true");
+  $("#overlay").classList.remove("show");
+  document.body.style.overflow = "";
+}
+
+/* ---------- quick view ---------- */
+var qvQty = 1, qvId = null;
+function openQuickView(id){
+  var p = productById(id);
+  qvId = id; qvQty = 1;
+  var off = p.old ? Math.round((1 - p.price/p.old) * 100) : 0;
+  var feats = p.feats.map(function(f){ return "<li>"+f+"</li>"; }).join("");
+  var gallery = (p.imgs && p.imgs.length > 1) ? p.imgs : [p.img];
+  var thumbs = "";
+  if (gallery.length > 1){
+    thumbs = '<div class="qv-thumbs">' + gallery.map(function(g, i){
+      return '<button type="button" data-thumb="'+i+'" class="'+(i===0 ? "active" : "")+'" aria-label="عرض الصورة '+(i+1)+'"><img src="'+g+'" alt="" /></button>';
+    }).join("") + '</div>';
+  }
+  $("#qvContent").innerHTML =
+    '<div class="qv-gallery"><img id="qvMain" src="'+p.img+'" alt="'+p.alt+'" />' + thumbs + '</div>'
+    + '<div class="qv-info">'
+    + '<span class="cat" style="color:var(--accent);font-weight:700;font-size:.85rem">'+CATEGORIES[p.cat]+'</span>'
+    + '<h3>'+p.name+'</h3>'
+    + '<p class="desc">'+p.desc+'</p>'
+    + '<ul>'+feats+'</ul>'
+    + '<div class="price-row"><span class="price" style="font-size:1.5rem">'+fmt(p.price)+' <small>جنيه</small></span>'
+    + (p.old ? '<span class="old">'+fmt(p.old)+' جنيه</span><span class="off">وفّر '+off+'%</span>' : '')
+    + '</div>'
+    + '<div class="qv-actions">'
+    + '<span class="qty"><button id="qvDec" aria-label="إنقاص الكمية">−</button><output id="qvOut">1</output><button id="qvInc" aria-label="زيادة الكمية">+</button></span>'
+    + '<button class="add-btn" id="qvAdd">ضيف للسلة</button>'
+    + '</div>'
+    + '<p style="color:var(--muted);font-size:.86rem;margin-top:12px">شحن مجاني لو طلبك عدى 1,000 جنيه · استرجاع خلال 14 يوم</p>'
+    + '</div>';
+  $("#qvModal").classList.add("show");
+  document.body.style.overflow = "hidden";
+  $("#qvInc").addEventListener("click", function(){ qvQty++; $("#qvOut").textContent = qvQty; });
+  $("#qvDec").addEventListener("click", function(){ if (qvQty>1) qvQty--; $("#qvOut").textContent = qvQty; });
+  $("#qvAdd").addEventListener("click", function(){
+    addToCart(qvId, qvQty);
+    closeQuickView(); openDrawer();
+  });
+  document.querySelectorAll("[data-thumb]").forEach(function(el){
+    el.addEventListener("click", function(){
+      var i = parseInt(el.getAttribute("data-thumb"), 10);
+      $("#qvMain").src = gallery[i];
+      document.querySelectorAll("[data-thumb]").forEach(function(b){ b.classList.toggle("active", b === el); });
+    });
+  });
+}
+function closeQuickView(){
+  $("#qvModal").classList.remove("show");
+  if (!$("#drawer").classList.contains("open")) document.body.style.overflow = "";
+}
+
+/* ---------- toast + copy ---------- */
+var toastTimer = null;
+function showToast(msg){
+  var t = $("#toast");
+  t.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg>' + msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2400);
+}
+function copyText(text){
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).catch(function(){ fallbackCopy(text); });
+  } else fallbackCopy(text);
+}
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); } catch(e){}
+  document.body.removeChild(ta);
+}
+
+/* ---------- wiring ---------- */
+document.querySelectorAll("[data-nav]").forEach(function(el){
+  el.addEventListener("click", function(){ setCategory(el.getAttribute("data-nav")); });
+});
+$("#searchToggle").addEventListener("click", function(){
+  var row = $("#searchRow");
+  row.classList.toggle("open");
+  if (row.classList.contains("open")) $("#topSearch").focus();
+});
+function syncSearch(v){
+  state.query = v;
+  $("#gridSearch").value = v; $("#topSearch").value = v;
+  renderGrid();
+}
+$("#topSearch").addEventListener("input", function(){ syncSearch(this.value); });
+$("#gridSearch").addEventListener("input", function(){ syncSearch(this.value); });
+$("#sortSel").addEventListener("change", function(){ state.sort = this.value; renderGrid(); });
+$("#copyCode").addEventListener("click", function(){ copyText("STYLEK10"); showToast("اتنسخ كود الخصم STYLEK10"); });
+$("#cartOpen").addEventListener("click", openDrawer);
+$("#drawerClose").addEventListener("click", closeDrawer);
+$("#overlay").addEventListener("click", closeDrawer);
+$("#qvClose").addEventListener("click", closeQuickView);
+$("#qvModal").addEventListener("click", function(e){ if (e.target === this) closeQuickView(); });
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape"){ closeQuickView(); closeDrawer(); }
+});
+
+renderCats();
+renderPills();
+renderGrid();
+updateCartBadge();
+</script>
+</body>
+</html>
