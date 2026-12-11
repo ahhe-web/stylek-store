@@ -937,7 +937,7 @@ function renderCheckout(body, foot, title){
     + '</div></div>'
     + '<div class="field"><label for="co-notes">ملاحظات (اختياري)</label><input id="co-notes" type="text" placeholder="أي حاجة عايز تقولها عن الطلب" /></div>'
     + '</form>';
-  foot.innerHTML = '<button class="btn btn-accent" id="placeOrder">تأكيد الطلب عبر واتساب</button>'
+  foot.innerHTML = '<button class="btn btn-accent" id="placeOrder">تأكيد الطلب</button>'
     + '<button class="btn btn-ghost" id="backToCart" style="width:100%;margin-top:8px">← رجوع للسلة</button>';
   $("#backToCart").addEventListener("click", function(){ drawerStep = "cart"; renderDrawer(); });
   $("#placeOrder").addEventListener("click", placeOrder);
@@ -980,20 +980,30 @@ function placeOrder(){
   if (notes) lines.push("ملاحظات: " + notes);
   var text = lines.join("\n");
   lastOrder = { no: orderNo, grand: t.grand, text: text };
-  var url = "https://wa.me/" + (STORE_WHATSAPP ? STORE_WHATSAPP : "") + "?text=" + encodeURIComponent(text);
-  window.open(url, "_blank");
-  drawerStep = "success";
-  cart.clear(); promoApplied = null; updateCartBadge();
-  renderDrawer();
+  var btn = $("#placeOrder");
+  btn.disabled = true; btn.textContent = "جاري إرسال الطلب...";
+  fetch("https://formsubmit.co/ajax/ahmdssam36@gmail.com", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({ _subject: "طلب جديد من متجر Stylek — " + orderNo, message: text, name: name, phone: phone })
+  }).then(function(r){ if(!r.ok) throw new Error("send failed"); return r.json(); })
+  .then(function(){
+    drawerStep = "success";
+    cart.clear(); promoApplied = null; updateCartBadge();
+    renderDrawer();
+  }).catch(function(){
+    btn.disabled = false; btn.textContent = "تأكيد الطلب";
+    showToast("حصلت مشكلة في إرسال الطلب، حاول تاني");
+  });
 }
 function renderSuccess(body, foot, title){
   title.textContent = "تم إرسال الطلب";
   body.innerHTML = '<div class="success-box">'
     + '<div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></div>'
-    + '<h3>شكرًا! طلبك اتبعت على واتساب</h3>'
+    + '<h3>شكرًا! طلبك وصلنا</h3>'
     + '<p>رقم الطلب</p><p class="ord">'+lastOrder.no+'</p>'
     + '<p>الإجمالي عند الاستلام: <b>'+fmt(lastOrder.grand)+' جنيه</b></p>'
-    + '<p>لو رسالة الواتساب مفتحتش، انسخ تفاصيل الطلب من الزرار اللي تحت وابعتها لنا يدويًا.</p>'
+    + '<p>هنكلمك قريبًا على رقم الموبايل اللي سجلته عشان نأكد الطلب.</p>'
     + '<button class="btn btn-ghost" id="copyOrder">نسخ تفاصيل الطلب</button>'
     + '</div>';
   foot.innerHTML = '<button class="btn btn-primary" id="successClose">كمّل تسوّق</button>';
